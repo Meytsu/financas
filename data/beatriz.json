@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-21",
+ "gerado_em": "2026-12-07",
  "pessoa": "beatriz",
  "nome": "Beatriz",
  "portador": "BEATRIZ WERNECK",
@@ -2603,11 +2603,10 @@
    "mes_fatura": "2026-11",
    "banco": "XP",
    "estabelecimento": "SAN PEIXE",
-   "categoria": "OUTROS",
+   "categoria": "ALIMENTAÇÃO",
    "parcela": "-",
    "valor": 39.64,
-   "fonte": "Fatura2026-11-10.csv",
-   "a_confirmar": true
+   "fonte": "Fatura2026-11-10.csv"
   },
   {
    "data": "2026-10-10",
@@ -2694,11 +2693,10 @@
    "mes_fatura": "2026-11",
    "banco": "XP",
    "estabelecimento": "ALINESILVEIRADA",
-   "categoria": "OUTROS",
+   "categoria": "ALIMENTAÇÃO",
    "parcela": "-",
    "valor": 27.0,
-   "fonte": "Fatura2026-11-10.csv",
-   "a_confirmar": true
+   "fonte": "Fatura2026-11-10.csv"
   },
   {
    "data": "2026-10-15",
@@ -2765,11 +2763,10 @@
    "mes_fatura": "2026-11",
    "banco": "XP",
    "estabelecimento": "ALINESILVEIRADA",
-   "categoria": "OUTROS",
+   "categoria": "ALIMENTAÇÃO",
    "parcela": "-",
    "valor": 24.0,
-   "fonte": "Fatura2026-11-10.csv",
-   "a_confirmar": true
+   "fonte": "Fatura2026-11-10.csv"
   },
   {
    "data": "2026-10-21",
@@ -2836,11 +2833,10 @@
    "mes_fatura": "2026-11",
    "banco": "XP",
    "estabelecimento": "ALINESILVEIRADA",
-   "categoria": "OUTROS",
+   "categoria": "ALIMENTAÇÃO",
    "parcela": "-",
    "valor": 22.0,
-   "fonte": "Fatura2026-11-10.csv",
-   "a_confirmar": true
+   "fonte": "Fatura2026-11-10.csv"
   },
   {
    "data": "2026-09-10",
@@ -2901,16 +2897,6 @@
    "data": "2026-11-06",
    "mes_fatura": "2026-12",
    "banco": "XP",
-   "estabelecimento": "VIVABEM PHARMA",
-   "categoria": "FARMÁCIA",
-   "parcela": "-",
-   "valor": 19.5,
-   "fonte": "Fatura2026-12-10.csv"
-  },
-  {
-   "data": "2026-11-06",
-   "mes_fatura": "2026-12",
-   "banco": "XP",
    "estabelecimento": "DL          *UBERRIDES",
    "categoria": "TRANSPORTE",
    "parcela": "-",
@@ -2918,15 +2904,24 @@
    "fonte": "Fatura2026-12-10.csv"
   },
   {
+   "data": "2026-11-06",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "VIVABEM PHARMA",
+   "categoria": "FARMÁCIA",
+   "parcela": "-",
+   "valor": 19.5,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
    "data": "2026-11-08",
    "mes_fatura": "2026-12",
    "banco": "XP",
    "estabelecimento": "SHEIN  *SHEIN.CO",
-   "categoria": "OUTROS",
+   "categoria": "VESTUÁRIO",
    "parcela": "1 de 3",
    "valor": 69.86,
-   "fonte": "Fatura2026-12-10.csv",
-   "a_confirmar": true
+   "fonte": "Fatura2026-12-10.csv"
   },
   {
    "data": "2026-11-09",
@@ -2962,34 +2957,31 @@
    "data": "2026-11-17",
    "mes_fatura": "2026-12",
    "banco": "XP",
-   "estabelecimento": "LUCICLEIDEALAIDE",
-   "categoria": "OUTROS",
-   "parcela": "-",
-   "valor": 29.9,
-   "fonte": "Fatura2026-12-10.csv",
-   "a_confirmar": true
-  },
-  {
-   "data": "2026-11-17",
-   "mes_fatura": "2026-12",
-   "banco": "XP",
-   "estabelecimento": "LUCICLEIDEALAIDE",
-   "categoria": "OUTROS",
-   "parcela": "-",
-   "valor": 29.9,
-   "fonte": "Fatura2026-12-10.csv",
-   "a_confirmar": true
-  },
-  {
-   "data": "2026-11-17",
-   "mes_fatura": "2026-12",
-   "banco": "XP",
    "estabelecimento": "A FELICIDADE",
-   "categoria": "OUTROS",
+   "categoria": "ALIMENTAÇÃO",
    "parcela": "-",
    "valor": 4.5,
-   "fonte": "Fatura2026-12-10.csv",
-   "a_confirmar": true
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-17",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "LUCICLEIDEALAIDE",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 29.9,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-17",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "LUCICLEIDEALAIDE",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 29.9,
+   "fonte": "Fatura2026-12-10.csv"
   },
   {
    "data": "2026-11-18",
@@ -2999,6 +2991,176 @@
    "categoria": "MERCADO",
    "parcela": "-",
    "valor": 18.64,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-19",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "DL*99 RIDE",
+   "categoria": "TRANSPORTE",
+   "parcela": "-",
+   "valor": 13.9,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-20",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "INFPAY 64119519 MARINA SA",
+   "categoria": "OUTROS",
+   "parcela": "-",
+   "valor": 20.0,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-20",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "TED ATLANTICO LTD",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 19.9,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-20",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "TEMPERO DA FAZEND",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 9.9,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-20",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "IFD*PIZZARIA MATUTA - ZON",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 72.9,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-21",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "IFD*JCMF COMERCIO DE A",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 58.39,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-22",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "CARREFOUR P PCR",
+   "categoria": "MERCADO",
+   "parcela": "-",
+   "valor": 54.34,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-22",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "CARREFOUR REC 45",
+   "categoria": "MERCADO",
+   "parcela": "-",
+   "valor": 32.57,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-23",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "ANDRE REFEICOES",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 27.0,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-24",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "WILLIAMLANCHES",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 6.5,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-24",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "WILLIAMLANCHES",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 8.0,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "1 de 10",
+   "valor": 160.0,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-26",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "CARLOSANDRE",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 12.0,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-26",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "DL*99 RIDE",
+   "categoria": "TRANSPORTE",
+   "parcela": "-",
+   "valor": 13.3,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-26",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "ATACAREJO BONGI",
+   "categoria": "MERCADO",
+   "parcela": "-",
+   "valor": 84.49,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-27",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "DL*99 RIDE",
+   "categoria": "TRANSPORTE",
+   "parcela": "-",
+   "valor": 9.0,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-12-01",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "CLINICASIM",
+   "categoria": "CONSULTA",
+   "parcela": "1 de 3",
+   "valor": 82.68,
    "fonte": "Fatura2026-12-10.csv"
   },
   {
@@ -3016,22 +3178,150 @@
    "mes_fatura": "2027-01",
    "banco": "XP",
    "estabelecimento": "SHEIN  *SHEIN.CO",
-   "categoria": "OUTROS",
+   "categoria": "VESTUÁRIO",
    "parcela": "2 de 3",
    "valor": 69.86,
-   "fonte": "projeção (parcela futura)",
-   "a_confirmar": true
+   "fonte": "Fatura2027-01-10.csv"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-01",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "2 de 10",
+   "valor": 160.0,
+   "fonte": "Fatura2027-01-10.csv"
+  },
+  {
+   "data": "2026-12-01",
+   "mes_fatura": "2027-01",
+   "banco": "XP",
+   "estabelecimento": "CLINICASIM",
+   "categoria": "CONSULTA",
+   "parcela": "2 de 3",
+   "valor": 82.66,
+   "fonte": "Fatura2027-01-10.csv"
+  },
+  {
+   "data": "2026-12-04",
+   "mes_fatura": "2027-01",
+   "banco": "XP",
+   "estabelecimento": "THAYSA ALVES DA S",
+   "categoria": "BELEZA",
+   "parcela": "1 de 2",
+   "valor": 160.0,
+   "fonte": "Fatura2027-01-10.csv"
   },
   {
    "data": "2026-11-08",
    "mes_fatura": "2027-02",
    "banco": "XP",
    "estabelecimento": "SHEIN  *SHEIN.CO",
-   "categoria": "OUTROS",
+   "categoria": "VESTUÁRIO",
    "parcela": "3 de 3",
    "valor": 69.86,
-   "fonte": "projeção (parcela futura)",
-   "a_confirmar": true
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-02",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "3 de 10",
+   "valor": 160.0,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-12-01",
+   "mes_fatura": "2027-02",
+   "banco": "XP",
+   "estabelecimento": "CLINICASIM",
+   "categoria": "CONSULTA",
+   "parcela": "3 de 3",
+   "valor": 82.68,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-12-04",
+   "mes_fatura": "2027-02",
+   "banco": "XP",
+   "estabelecimento": "THAYSA ALVES DA S",
+   "categoria": "BELEZA",
+   "parcela": "2 de 2",
+   "valor": 160.0,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-03",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "4 de 10",
+   "valor": 160.0,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-04",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "5 de 10",
+   "valor": 160.0,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-05",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "6 de 10",
+   "valor": 160.0,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-06",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "7 de 10",
+   "valor": 160.0,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-07",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "8 de 10",
+   "valor": 160.0,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-08",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "9 de 10",
+   "valor": 160.0,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-09",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "10 de 10",
+   "valor": 160.0,
+   "fonte": "projeção (parcela futura)"
   }
  ]
 }

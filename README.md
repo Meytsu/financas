@@ -73,7 +73,7 @@ npm run build                                # o mesmo build que o GitHub Action
 |---|---|
 | Faturas XP até ago/26 + Nubank (histórico) | `public/data.json` (dados do painel antigo, só leitura) |
 | Faturas XP set e out/26 | Supabase, `transacoes_variaveis` (mais completo que o histórico) |
-| Faturas XP de nov/26 em diante | CSVs oficiais da XP (`FaturaAAAA-MM-10.csv`): nov/26, dez/26 (parcial, compras até 18/11), jan/27 e fev/27 (só parcelas) |
+| Faturas XP de nov/26 em diante | CSVs oficiais da XP (`FaturaAAAA-MM-10.csv`): nov/26, dez/26 (fechada), jan/27 (parcial, compras até 05/12) e fev/27 (só parcelas) |
 | Despesas fixas | Supabase, `despesas_fixas` (sem a Feira — agora é gasta no cartão) |
 | Boletos e financiamentos | Supabase, `outras_despesas` |
 | Renda, teto, reserva, energia | `PESSOAS` no script |
@@ -265,15 +265,21 @@ dashboard/                       (este repositório)
 - Bongi de 14/11 (R$ 75,12 e R$ 35,49) são compras pequenas: não divididas.
 - LUCICLEIDEALAIDE aparece duas vezes em 17/11 (R$ 29,90 cada) — são duas linhas na fatura oficial, mantidas.
 
+**2026-12-07 — fatura de dez/26 fechada e jan/27 parcial**
+- CSV de dez/26 final (compras até 29/11) e de jan/27 com compras até 05/12. Dez/26: Henrique **R$ 2.642,49** (220% do teto), Beatriz **R$ 1.535,57** (192%); total R$ 4.178,06 = CSV (R$ 4.328,06) − estorno de R$ 150 do Bongi (pago em 20/11). Jan/27 até agora: Henrique R$ 970,70, Beatriz R$ 537,45 — confere exato com o CSV.
+- Categorias confirmadas pelo Henrique (viraram regra): SHEIN = Vestuário; LUCICLEIDEALAIDE, A FELICIDADE, LMSERVICELTDA, TED ATLANTICO, ALINESILVEIRADA, DB BRIGADEIRO, SUBWAY, TEMPERO DA FAZEND, ANDRE REFEICOES, SAN PEIXE = Alimentação; THAYSA ALVES = Beleza; INFPAY MARINA SA e MP*ANDREANTONIOD = Outros.
+- Categoria nova **MANUTENÇÃO** (casa, separada de Manutenção veículo): G FRIO REFRIGERACAO, ARA CASA NOVA e FERREIR*FERREIRA COST (10× de 25/11).
+- Rodado no PC Windows: `python -X utf8 scripts/gerar_dados.py` (sem `-X utf8` o Python do Windows lê em cp1252 e quebra).
+
 ## 7. Pendências
 
 1. **Automação das compras pelo celular** (Google Carteira → MacroDroid → Supabase → site atualizado sozinho) — falta o print de uma notificação real; ver [docs/automacao-cartao.md](docs/automacao-cartao.md).
-2. **Categorias a confirmar:** LMSERVICELTDA (R$ 35,26) e MP*ANDREANTONIOD (R$ 4,20) do Henrique; SAN PEIXE, ALINESILVEIRADA, SHEIN, LUCICLEIDEALAIDE e A FELICIDADE (Beatriz).
+2. **Categorias a confirmar:** nenhuma (todas confirmadas em 2026-12-07).
 3. **Adiantamento real** do Henrique (hoje estimado em R$ 2.158,32).
 4. **Feriados** no 5º dia útil da Beatriz (hoje só pula sábado e domingo).
 5. **Textos dentro dos gráficos** crescem em tela cheia (os SVG escalam com a largura) — principalmente Sankey e cascata.
 6. **RLS do Supabase** nas tabelas antigas.
-7. **Fatura de dez/26** ainda parcial (compras até 18/11) — baixar de novo quando fechar (dia 02/12).
+7. **Fatura de jan/27** ainda parcial (compras até 05/12) — baixar de novo quando fechar (dia 02/01).
 
 ## 8. Para continuar
 

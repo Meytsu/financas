@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-21",
+ "gerado_em": "2026-12-07",
  "pessoa": "henrique",
  "nome": "Henrique",
  "portador": "HENRIQUE ALVES",
@@ -7465,11 +7465,10 @@
    "mes_fatura": "2026-11",
    "banco": "XP",
    "estabelecimento": "LMSERVICELTDA",
-   "categoria": "OUTROS",
+   "categoria": "ALIMENTAÇÃO",
    "parcela": "-",
    "valor": 35.26,
-   "fonte": "Fatura2026-11-10.csv",
-   "a_confirmar": true
+   "fonte": "Fatura2026-11-10.csv"
   },
   {
    "data": "2026-10-02",
@@ -7812,16 +7811,6 @@
    "data": "2026-11-05",
    "mes_fatura": "2026-12",
    "banco": "XP",
-   "estabelecimento": "MG COMERCIO DE AL",
-   "categoria": "ALIMENTAÇÃO",
-   "parcela": "-",
-   "valor": 18.99,
-   "fonte": "Fatura2026-12-10.csv"
-  },
-  {
-   "data": "2026-11-05",
-   "mes_fatura": "2026-12",
-   "banco": "XP",
    "estabelecimento": "MP*LOTERIASONLINETE5V",
    "categoria": "LOTERIA",
    "parcela": "-",
@@ -7839,13 +7828,13 @@
    "fonte": "Fatura2026-12-10.csv"
   },
   {
-   "data": "2026-11-07",
+   "data": "2026-11-05",
    "mes_fatura": "2026-12",
    "banco": "XP",
-   "estabelecimento": "ATACAREJO BONGI",
-   "categoria": "MERCADO",
+   "estabelecimento": "MG COMERCIO DE AL",
+   "categoria": "ALIMENTAÇÃO",
    "parcela": "-",
-   "valor": 32.72,
+   "valor": 18.99,
    "fonte": "Fatura2026-12-10.csv"
   },
   {
@@ -7856,6 +7845,16 @@
    "categoria": "COMBUSTÍVEL",
    "parcela": "-",
    "valor": 20.0,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-07",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "ATACAREJO BONGI",
+   "categoria": "MERCADO",
+   "parcela": "-",
+   "valor": 32.72,
    "fonte": "Fatura2026-12-10.csv"
   },
   {
@@ -7886,8 +7885,7 @@
    "categoria": "OUTROS",
    "parcela": "-",
    "valor": 4.2,
-   "fonte": "Fatura2026-12-10.csv",
-   "a_confirmar": true
+   "fonte": "Fatura2026-12-10.csv"
   },
   {
    "data": "2026-11-11",
@@ -7913,20 +7911,20 @@
    "data": "2026-11-14",
    "mes_fatura": "2026-12",
    "banco": "XP",
-   "estabelecimento": "ATACAREJO BONGI",
-   "categoria": "MERCADO",
+   "estabelecimento": "PETROCAL TORRE",
+   "categoria": "COMBUSTÍVEL",
    "parcela": "-",
-   "valor": 35.49,
+   "valor": 57.85,
    "fonte": "Fatura2026-12-10.csv"
   },
   {
    "data": "2026-11-14",
    "mes_fatura": "2026-12",
    "banco": "XP",
-   "estabelecimento": "PETROCAL TORRE",
-   "categoria": "COMBUSTÍVEL",
+   "estabelecimento": "ATACAREJO BONGI",
+   "categoria": "MERCADO",
    "parcela": "-",
-   "valor": 57.85,
+   "valor": 35.49,
    "fonte": "Fatura2026-12-10.csv"
   },
   {
@@ -7937,6 +7935,116 @@
    "categoria": "MERCADO",
    "parcela": "-",
    "valor": 95.01,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-20",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "FERREIRA COSTA",
+   "categoria": "ELETRÔNICOS",
+   "parcela": "1 de 4",
+   "valor": 51.9,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-22",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "CARREFOUR REC 45",
+   "categoria": "MERCADO",
+   "parcela": "-",
+   "valor": 31.06,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-22",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "DB BRIGADEIRO LTDA",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 48.07,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-23",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "PADARIA NOVA PARI",
+   "categoria": "MERCADO",
+   "parcela": "-",
+   "valor": 41.4,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-24",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "FERREIRA COSTA",
+   "categoria": "ELETRÔNICOS",
+   "parcela": "-",
+   "valor": 8.9,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "1 de 10",
+   "valor": 69.99,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "NETFLIX.COM",
+   "categoria": "ASSINATURA",
+   "parcela": "-",
+   "valor": 25.9,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-26",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "ASTROS BARBEARIA",
+   "categoria": "BELEZA",
+   "parcela": "-",
+   "valor": 50.0,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-28",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "FROSTY SAN MARTIN",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 27.45,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-29",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "CARREFOUR P PCR",
+   "categoria": "MERCADO",
+   "parcela": "-",
+   "valor": 58.24,
+   "fonte": "Fatura2026-12-10.csv"
+  },
+  {
+   "data": "2026-11-29",
+   "mes_fatura": "2026-12",
+   "banco": "XP",
+   "estabelecimento": "CARREFOUR REC 45",
+   "categoria": "MERCADO",
+   "parcela": "-",
+   "valor": 149.24,
    "fonte": "Fatura2026-12-10.csv"
   },
   {
@@ -7970,6 +8078,76 @@
    "fonte": "Fatura2027-01-10.csv"
   },
   {
+   "data": "2026-11-20",
+   "mes_fatura": "2027-01",
+   "banco": "XP",
+   "estabelecimento": "FERREIRA COSTA",
+   "categoria": "ELETRÔNICOS",
+   "parcela": "2 de 4",
+   "valor": 51.9,
+   "fonte": "Fatura2027-01-10.csv"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-01",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "2 de 10",
+   "valor": 69.99,
+   "fonte": "Fatura2027-01-10.csv"
+  },
+  {
+   "data": "2026-12-02",
+   "mes_fatura": "2027-01",
+   "banco": "XP",
+   "estabelecimento": "GOOGLE ONE",
+   "categoria": "ASSINATURA",
+   "parcela": "-",
+   "valor": 35.99,
+   "fonte": "Fatura2027-01-10.csv"
+  },
+  {
+   "data": "2026-12-05",
+   "mes_fatura": "2027-01",
+   "banco": "XP",
+   "estabelecimento": "PETROCAL TORRE",
+   "categoria": "COMBUSTÍVEL",
+   "parcela": "-",
+   "valor": 62.75,
+   "fonte": "Fatura2027-01-10.csv"
+  },
+  {
+   "data": "2026-12-05",
+   "mes_fatura": "2027-01",
+   "banco": "XP",
+   "estabelecimento": "ARA CASA NOVA MAT.CONS",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "-",
+   "valor": 44.0,
+   "fonte": "Fatura2027-01-10.csv"
+  },
+  {
+   "data": "2026-12-05",
+   "mes_fatura": "2027-01",
+   "banco": "XP",
+   "estabelecimento": "SUBWAY FERREIRA COSTA",
+   "categoria": "ALIMENTAÇÃO",
+   "parcela": "-",
+   "valor": 65.0,
+   "fonte": "Fatura2027-01-10.csv"
+  },
+  {
+   "data": "2026-12-05",
+   "mes_fatura": "2027-01",
+   "banco": "XP",
+   "estabelecimento": "G FRIO REFRIGERACAO",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "-",
+   "valor": 45.75,
+   "fonte": "Fatura2027-01-10.csv"
+  },
+  {
    "data": "2026-09-07",
    "mes_fatura": "2027-02",
    "banco": "XP",
@@ -7988,6 +8166,106 @@
    "parcela": "3 de 3",
    "valor": 326.66,
    "fonte": "Fatura2027-02-10.csv"
+  },
+  {
+   "data": "2026-11-20",
+   "mes_fatura": "2027-02",
+   "banco": "XP",
+   "estabelecimento": "FERREIRA COSTA",
+   "categoria": "ELETRÔNICOS",
+   "parcela": "3 de 4",
+   "valor": 51.9,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-02",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "3 de 10",
+   "valor": 69.99,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-20",
+   "mes_fatura": "2027-03",
+   "banco": "XP",
+   "estabelecimento": "FERREIRA COSTA",
+   "categoria": "ELETRÔNICOS",
+   "parcela": "4 de 4",
+   "valor": 51.9,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-03",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "4 de 10",
+   "valor": 69.99,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-04",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "5 de 10",
+   "valor": 69.99,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-05",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "6 de 10",
+   "valor": 69.99,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-06",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "7 de 10",
+   "valor": 69.99,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-07",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "8 de 10",
+   "valor": 69.99,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-08",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "9 de 10",
+   "valor": 69.99,
+   "fonte": "projeção (parcela futura)"
+  },
+  {
+   "data": "2026-11-25",
+   "mes_fatura": "2027-09",
+   "banco": "XP",
+   "estabelecimento": "FERREIR*FERREIRA COST",
+   "categoria": "MANUTENÇÃO",
+   "parcela": "10 de 10",
+   "valor": 69.99,
+   "fonte": "projeção (parcela futura)"
   }
  ]
 }
